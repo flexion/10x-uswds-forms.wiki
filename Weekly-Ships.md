@@ -7,7 +7,7 @@
 * Button Groups guidance
 * Updating existing Numeric field guidance (PR for review)
 * Updating existing Date input numeric field guidance (PR for review)
-* Capturing discrepancies in uswds readme where build instructions may no longer be correct
+* Capturing discrepancies in uswds readme where build instructions may no longer be correct (will verify experiences and create PRs for changes)
 
 ### We've also:
 * Kicked off with the USWDS team
