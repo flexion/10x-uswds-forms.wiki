@@ -1,10 +1,10 @@
 ## 2020-03-26 Sprint Review
 
 ### In this sprint we're working on:
-* Character Count code
-* Character Count guidance (PR for review)
 * Button Groups code 
 * Button Groups guidance
+* Character Count code
+* Character Count guidance (PR for review)
 * Updating existing Numeric field guidance (PR for review)
 * Updating existing Date input numeric field guidance (PR for review)
 * Capturing discrepancies in uswds readme where build instructions may no longer be correct (will verify experiences and create PRs for changes)
@@ -15,4 +15,6 @@
 * Gained access to 2 of 3 necessary repositories (uswds, uswds-site). 
 
 ### We'll need:
+* Discussion about review process and when to invoke Dan
+* Process for getting things merged (additional code review? JS vs. code? Additional SOPs)
 * Access to uswds-for-designers repo (not immediately necessary)
