@@ -27,5 +27,8 @@
 * Design assets (Adobe XD, Sketch) for button group
 * Design assets (Adobe XD, Sketch) for character count
 * Design assets (Adobe XD, Sketch) for autocomplete combo box
+
+### Also doing/done
 * Dan reviewing PRs on numeric input and date guidance updates
 * Reviewing and updating build instructions
+* Reviewing CARED framework for contribution and applying to existing work
