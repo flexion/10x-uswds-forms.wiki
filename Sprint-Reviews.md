@@ -28,4 +28,4 @@
 * Design assets (Adobe XD, Sketch) for character count
 * Design assets (Adobe XD, Sketch) for autocomplete combo box
 * Dan reviewing PRs on numeric input and date guidance updates
-* Reviwing and updating build instructions
+* Reviewing and updating build instructions
