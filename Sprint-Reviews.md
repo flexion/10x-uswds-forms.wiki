@@ -1,3 +1,40 @@
+## 2020-04-09 Sprint Review
+
+### In this sprint we're working on:
+* Wrapping up Button Groups code & guidance
+* Character Count code
+* Combo Box code
+* Creating design assets for Character Count
+* User testing Character Count
+
+### We successfully…
+* Merged numeric field guidance
+* Marged date input numeric field guidance
+
+### Next sprint we plan on tackling:
+* Iterating on Character Count user feedback
+* Clarifying guidance on Character Count
+* Clarifying guidance on Combo Box
+* Document upload code and guidance
+* Setting up a JAWS test box
+
+### We need...
+
+
+## 2020-04-01 10x Check-in
+
+### Next batch of WIP
+* Autocomplete Combo box guidance
+* Autocomplete Combo box component
+* Design assets (Adobe XD, Sketch) for button group
+* Design assets (Adobe XD, Sketch) for character count
+* Design assets (Adobe XD, Sketch) for autocomplete combo box
+
+### Also doing/done
+* Dan reviewing PRs on numeric input and date guidance updates
+* Reviewing and updating build instructions
+* Reviewing CARED framework for contribution and applying to existing work
+
 ## 2020-03-26 Sprint Review
 
 ### In this sprint we're working on:
@@ -18,17 +55,3 @@
 * Discussion about review process and when to invoke Dan
 * Process for getting things merged (additional code review? JS vs. code? Additional SOPs)
 * Access to uswds-for-designers repo (not immediately necessary)
-
-## 2020-04-01 10x Check-in
-
-### Next batch of WIP
-* Autocomplete Combo box guidance
-* Autocomplete Combo box component
-* Design assets (Adobe XD, Sketch) for button group
-* Design assets (Adobe XD, Sketch) for character count
-* Design assets (Adobe XD, Sketch) for autocomplete combo box
-
-### Also doing/done
-* Dan reviewing PRs on numeric input and date guidance updates
-* Reviewing and updating build instructions
-* Reviewing CARED framework for contribution and applying to existing work
