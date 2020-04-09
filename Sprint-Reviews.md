@@ -5,7 +5,7 @@
 * Character Count code
 * Combo Box code
 * Creating design assets for Character Count
-* User testing Character Count
+* User feedback on Character Count
 
 ### We successfully…
 * Merged numeric field guidance
@@ -19,7 +19,8 @@
 * Setting up a JAWS test box
 
 ### We need...
-
+* Input on workflow for design assets (reviewing & finalizing updates to XD and Sketch files)
+* Updated Sketch file & green light to work on that
 
 ## 2020-04-01 10x Check-in
 
