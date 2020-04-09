@@ -1,5 +1,7 @@
 Welcome to the 10x USWDS Advanced Form Controls phase 3 project wiki!
 
 ## Sprint Reviews & 10x Check-ins
-* [2020-03-26 - sprint review](https://github.com/flexion/10x-uswds-forms/wiki/Sprint-Reviews#2020-03-26-sprint-review)
+
+* [2020-04-09 - sprint review](https://github.com/flexion/10x-uswds-forms/wiki/Sprint-Reviews#2020-04-09-sprint-review)
 * [2020-04-01 - 10x check-in](https://github.com/flexion/10x-uswds-forms/wiki/Sprint-Reviews#2020-04-01-10x-check-in)
+* [2020-03-26 - sprint review](https://github.com/flexion/10x-uswds-forms/wiki/Sprint-Reviews#2020-03-26-sprint-review)
