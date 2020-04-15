@@ -13,6 +13,7 @@
 ### Also doing/done
 * First retro with Dan
 * "Scrappy" user testing/feedback on Character Count
+* Setup JAWS test box
 * Numeric input and date guidance updates merged into USWDS 2.7.0
 * Working through changes to working agreement on branch/merge process
 
