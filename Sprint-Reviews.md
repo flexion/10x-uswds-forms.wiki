@@ -9,14 +9,15 @@
 * Design assets (Adobe XD, Sketch) for autocomplete combo box
 
 ### Also doing/done
+* Scrappy user testing/feedback on Character Count
 * Numeric input and date guidance updates merged into USWDS 2.7.0
 * Working through changes to working agreement on branch/merge process
 
-### Action items from Retro
-[x] Get a release ready for Tuesday before the April call
-[ ] Goal to move towards is a sprint release cadence with Monthly release to the users
-[ ] Start to think about Release Milestones in Planning
-[x] Experiment with ad hoc Hangout for deciding if the “thing” is done-done
+### Action items from retro
+- [x] Get a release ready for Tuesday before the April call
+- [ ] Goal to move towards is a sprint release cadence with Monthly release to the users
+- [ ] Start to think about Release Milestones in Planning
+- [x] Experiment with ad hoc Hangout for deciding if the “thing” is done-done
 
 ## 2020-04-09 Sprint Review
 
