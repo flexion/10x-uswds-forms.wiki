@@ -9,7 +9,8 @@
 * Design assets (Adobe XD, Sketch) for autocomplete combo box
 
 ### Also doing/done
-* Scrappy user testing/feedback on Character Count
+* First retro with Dan
+* "Scrappy" user testing/feedback on Character Count
 * Numeric input and date guidance updates merged into USWDS 2.7.0
 * Working through changes to working agreement on branch/merge process
 
