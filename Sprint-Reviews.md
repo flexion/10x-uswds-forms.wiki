@@ -4,6 +4,7 @@
 * Iterating on Character Count user feedback
 * Autocomplete Combo box guidance
 * Autocomplete Combo box component
+* Button groups evolution (guidance & component)
 * Date picker component
 * Design assets (Adobe XD, Sketch) for button group
 * Design assets (Adobe XD, Sketch) for character count
