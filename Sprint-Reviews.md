@@ -2,14 +2,13 @@
 
 ### Next batch of WIP
 * Iterating on Character Count user feedback
-* Autocomplete Combo box guidance
-* Autocomplete Combo box component
-* Button groups evolution (guidance & component)
+* Autocomplete Combo box guidance & component [demo]
+* Button groups evolution (guidance & component) [demo]
 * Date picker component
-* Design assets (Adobe XD, Sketch) for button group
-* Design assets (Adobe XD, Sketch) for character count
-* Design assets (Adobe XD, Sketch) for autocomplete combo box
-* Design assets (Adobe XD, Sketch) for date picker
+* Design assets (Adobe XD, Sketch) for Button Group
+* Design assets (Adobe XD, Sketch) for Character Count
+* Design assets (Adobe XD, Sketch) for Autocomplete Combo Box
+* Design assets (Adobe XD, Sketch) for Date Picker
 
 ### Also doing/done
 * First retro with Dan
