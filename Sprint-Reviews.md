@@ -1,3 +1,23 @@
+## 2020-04-15 10x Check-in
+
+### Next batch of WIP
+* Iterating on Character Count user feedback
+* Autocomplete Combo box guidance
+* Autocomplete Combo box component
+* Design assets (Adobe XD, Sketch) for button group
+* Design assets (Adobe XD, Sketch) for character count
+* Design assets (Adobe XD, Sketch) for autocomplete combo box
+
+### Also doing/done
+* Numeric input and date guidance updates merged into USWDS 2.7.0
+* Working through changes to working agreement on branch/merge process
+
+### Action items from Retro
+[x] Get a release ready for Tuesday before the April call
+[ ] Goal to move towards is a sprint release cadence with Monthly release to the users
+[ ] Start to think about Release Milestones in Planning
+[x] Experiment with ad hoc Hangout for deciding if the “thing” is done-done
+
 ## 2020-04-09 Sprint Review
 
 ### In this sprint we're working on:
