@@ -10,7 +10,9 @@
 * ...
 
 ### We need...
-* Discussion with Dan re: design assets and icons
+* Discussion with Dan re: design assets and icons (applies to calendar picker and file upload)
+* Review on button group pull request
+* Discussion with Dan re: file upload
 
 
 ## 2020-04-15 10x Check-in
