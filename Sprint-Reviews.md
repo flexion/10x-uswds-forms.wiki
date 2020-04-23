@@ -10,14 +10,12 @@
 ### Next sprint we plan on tackling:
 * Asking USWDS user community for feedback on components in progress
 * Finalizing design assets for Button groups, Character limit, Combo box, Date picker, and File upload (Sketch and Adobe XD)
+* Guidance, accessibility, validation, edge cases, and cross browser testing for Date Picker
 
 ### We need...
 * Discussion with Dan re: design assets and icons (applies to calendar picker and file upload)
 * Review on button group pull request
 * Discussion with Dan re: file upload
-
-### Next sprint we plan on tackling:
-* Guidance, accessibility, validation, edge cases, and cross browser testing for Date Picker
 
 ## 2020-04-15 10x Check-in
 
