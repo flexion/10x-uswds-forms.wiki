@@ -7,7 +7,8 @@
 * Gathered user/community feedback on WIP for Date picker and Character count
 
 ### Next sprint we plan on tackling:
-* ...
+* Asking USWDS user community for feedback on components in progress
+* Finalizing design assets for Button groups, Caracter limit, Combo box, Date picker, and File upload (Sketch and Adobe XD)
 
 ### We need...
 * Discussion with Dan re: design assets and icons (applies to calendar picker and file upload)
