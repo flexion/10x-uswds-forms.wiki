@@ -17,7 +17,7 @@
 * Discussion with Dan re: file upload
 
 ### Next sprint we plan on tackling:
-Guidance, accessibility, validation, edge cases, and cross browser testing for Date Picker
+* Guidance, accessibility, validation, edge cases, and cross browser testing for Date Picker
 
 ## 2020-04-15 10x Check-in
 
