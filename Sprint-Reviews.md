@@ -5,6 +5,7 @@
 
 ### We successfully…
 * Gathered user/community feedback on WIP for Date picker and Character count
+* Implemented the initial view, mouse and keyboard functionality for the Date Picker
 
 ### Next sprint we plan on tackling:
 * Asking USWDS user community for feedback on components in progress
@@ -15,6 +16,8 @@
 * Review on button group pull request
 * Discussion with Dan re: file upload
 
+### Next sprint we plan on tackling:
+Guidance, accessibility, validation, edge cases, and cross browser testing for Date Picker
 
 ## 2020-04-15 10x Check-in
 
