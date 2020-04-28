@@ -2,10 +2,13 @@
 
 ### Next batch of WIP
 * Create file upload design assets
+* Figure out how to handle localization and interactive components
 
 ### Also doing/done
 * Development progress on Date picker
 * Initial review of design assets (Dan & Ben) - Button groups, Character limit, Combo box, Date picker
+* Merged Button Group into the develop branch for next release
+* Development progress on file upload
 
 ## 2020-04-23 Sprint Review
 
