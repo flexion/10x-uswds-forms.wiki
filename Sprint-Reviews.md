@@ -4,7 +4,7 @@
 * Create file upload design assets
 
 ### Also doing/done
-* ...
+* Initial review of design assets (Dan & Ben)
 
 ## 2020-04-23 Sprint Review
 
