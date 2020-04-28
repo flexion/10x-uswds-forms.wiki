@@ -1,5 +1,3 @@
-## 2020-04-23 Sprint Review
-
 ## 2020-04-29 10x Check-in
 
 ### Next batch of WIP
@@ -14,7 +12,7 @@
 - [ ] Start to think about Release Milestones in Planning
 - [x] Experiment with ad hoc Hangout for deciding if the “thing” is done-done
 
-
+## 2020-04-23 Sprint Review
 
 ### In this sprint we're working on:
 * Creating design assets for Button groups, Character limit, Combo box, Date picker, and File upload (Sketch and Adobe XD)
