@@ -4,7 +4,8 @@
 * Create file upload design assets
 
 ### Also doing/done
-* Initial review of design assets (Dan & Ben)
+* Development progress on Date picker
+* Initial review of design assets (Dan & Ben) - Button groups, Character limit, Combo box, Date picker
 
 ## 2020-04-23 Sprint Review
 
