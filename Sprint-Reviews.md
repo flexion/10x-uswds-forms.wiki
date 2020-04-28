@@ -1,16 +1,10 @@
 ## 2020-04-29 10x Check-in
 
 ### Next batch of WIP
-* ...
+* Create file upload design assets
 
 ### Also doing/done
 * ...
-
-### Action items from retro
-- [x] Get a release ready for Tuesday before the April call
-- [ ] Goal to move towards is a sprint release cadence with Monthly release to the users
-- [ ] Start to think about Release Milestones in Planning
-- [x] Experiment with ad hoc Hangout for deciding if the “thing” is done-done
 
 ## 2020-04-23 Sprint Review
 
