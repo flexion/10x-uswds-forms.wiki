@@ -1,14 +1,15 @@
 ## 2020-04-29 10x Check-in
 
 ### Next batch of WIP
-* Create file upload design assets
 * Figure out how to handle localization and interactive components
+* Finalize design assets (Sketch and Adobe XD) for Button groups, Character limit, Combo box, Date picker and submit a pull request
+* Beging creating design assets for file upload
 
 ### Also doing/done
 * Development progress on Date picker
-* Initial review of design assets (Dan & Ben) - Button groups, Character limit, Combo box, Date picker
 * Merged Button Group into the develop branch for next release
 * Development progress on file upload
+* Initial review of design assets (Dan & Ben) for Button groups, Character limit, Combo box, Date picker
 
 ## 2020-04-23 Sprint Review
 
