@@ -11,6 +11,8 @@
 * Development progress on file upload
 * Initial review of design assets (Dan & Ben) for Button groups, Character limit, Combo box, Date picker
 
+> 24% of Budget Used
+
 ## 2020-04-23 Sprint Review
 
 ### In this sprint we're working on:
