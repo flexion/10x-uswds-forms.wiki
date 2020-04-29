@@ -3,7 +3,7 @@
 ### Next batch of WIP
 * Figure out how to handle localization and interactive components
 * Finalize design assets (Sketch and Adobe XD) for Button groups, Character limit, Combo box, Date picker and submit a pull request
-* Beging creating design assets for file upload
+* Begin creating design assets for file upload
 
 ### Also doing/done
 * Development progress on Date picker
