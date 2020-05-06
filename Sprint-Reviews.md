@@ -1,7 +1,7 @@
 ## 2020-05-07 Sprint Review
 
 ### We successfully completed:
-* ...
+* Submitted PR for design assets (Sketch and Adobe XD) for Button groups, Character limit, Combo box, Date picker
 
 ### Next sprint we plan on tackling:
 * ...
