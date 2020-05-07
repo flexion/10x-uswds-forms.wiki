@@ -5,9 +5,11 @@
 
 ### Next sprint we plan on tackling:
 * Creating design assets for File upload and Tooltips (Sketch and Adobe XD)
+* finishing up tooltips
 
 ### We need...
-* ...
+* Feedback on tooltip
+* Questions answered on file upload
 
 
 
