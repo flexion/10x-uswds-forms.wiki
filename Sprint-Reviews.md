@@ -2,6 +2,7 @@
 
 ### We successfully completed:
 * Submitted PR for design assets (Sketch and Adobe XD) for Button groups, Character limit, Combo box, Date picker
+* Guidance, accessibility, validation, edge cases, and cross browser testing for Date Picker
 
 ### Next sprint we plan on tackling:
 * Creating design assets for File upload and Tooltips (Sketch and Adobe XD)
