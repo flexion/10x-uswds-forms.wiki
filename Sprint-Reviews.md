@@ -6,7 +6,7 @@
 ### Also doing/done
 * Minor revisions to design assets for combo box and date picker
 
-> XX% of Budget Used
+> 32% of Budget Used
 
 ## 2020-05-07 Sprint Review
 
