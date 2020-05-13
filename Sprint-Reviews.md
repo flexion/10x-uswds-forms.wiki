@@ -1,7 +1,7 @@
 ## 2020-05-14 10x Check-in
 
 ### Next batch of WIP
-* 
+* Begin creating design assets for date range picker
 
 ### Also doing/done
 * Minor revisions to design assets for combo box and date picker
