@@ -7,6 +7,7 @@
 
 ### Next sprint we plan on tackling:
 * Date range picker design & build
+* Continuing development on File upload
 
 ### We need...
 * Tooltip review by Dan
