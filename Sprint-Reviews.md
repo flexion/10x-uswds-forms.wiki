@@ -2,9 +2,10 @@
 
 ### We successfully completed:
 * USWDS Monthly Call demo of: updated numeric field and date input guidance, Button groups, Character limit, Combo box, Date picker (released in Version 2.7)
+* Minor updates to Combo box and Character limit based on user feedback
 
 ### Next sprint we plan on tackling:
-* 
+* Date range picker design & build
 
 ### We need...
 * Tooltip review by Dan
