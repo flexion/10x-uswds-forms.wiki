@@ -1,10 +1,13 @@
 ## 2020-05-27 10x Check-in
 
 ### Next batch of WIP
-* 
+* Finalize design of Date Range Picker
+* Finish design assets for Tool Tips
+* Finish design assets for File Upload
 
 ### Also doing/done
-* 
+* Deep-dive into [design considerations for Date Range Picker](https://docs.google.com/document/d/1DlVxLksHDnBQg8VbeiHTVeB5VdI7S6Zuh6UPK2xjEQQ/edit#heading=h.ul7w4p44ljf7)
+* Receiving [community feedback on File Upload design](https://docs.google.com/document/d/1ehXwzfzyYYlJf9pMpu3kDEMnFJMpZvWWV23PMXtGs20/edit)
 
 > XX% of Budget Used
 
