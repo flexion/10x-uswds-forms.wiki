@@ -8,6 +8,8 @@
 ### Also doing/done
 * Deep-dive into [design considerations for Date Range Picker](https://docs.google.com/document/d/1DlVxLksHDnBQg8VbeiHTVeB5VdI7S6Zuh6UPK2xjEQQ/edit#heading=h.ul7w4p44ljf7)
 * Receiving [community feedback on File Upload design](https://docs.google.com/document/d/1ehXwzfzyYYlJf9pMpu3kDEMnFJMpZvWWV23PMXtGs20/edit)
+* Pull request for tooltip: https://github.com/uswds/uswds/pull/3485
+* Pull request for tooltip guidance: https://github.com/uswds/uswds-site/pull/963
 
 > XX% of Budget Used
 
