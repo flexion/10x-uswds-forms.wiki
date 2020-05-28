@@ -11,7 +11,7 @@
 * Pull request for tooltip: https://github.com/uswds/uswds/pull/3485
 * Pull request for tooltip guidance: https://github.com/uswds/uswds-site/pull/963
 
-> XX% of Budget Used
+> 39% of Budget Used
 
 
 ## 2020-05-21 Sprint Review
