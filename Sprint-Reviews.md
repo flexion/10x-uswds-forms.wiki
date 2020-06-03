@@ -4,7 +4,9 @@
 * 
 
 ### Next sprint we plan on tackling:
-* 
+* Establishing standards/baseline approach for use of icons in form components (color, size, icon family, etc.)
+* Minor updates to design assets for Combo Box
+* Finishing design assets for Date Picker, Date Range Picker, File Upload, and Tooltip
 
 ### We need...
 * 
@@ -14,7 +16,7 @@
 
 ### Next batch of WIP
 * Finalize design of Date Range Picker
-* Finish design assets for Tool Tips
+* Finish design assets for Tooltip
 * Finish design assets for File Upload
 
 ### Also doing/done
