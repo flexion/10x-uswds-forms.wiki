@@ -6,8 +6,8 @@
 
 ### Next sprint we plan on tackling:
 * Guidelines for icons in form components (color, size, positioning, sourcing/family, implementation, etc.)
-* Minor updates to design assets for Combo Box
-* Finishing design assets for Date Picker, Date Range Picker, File Upload, and Tooltip
+* Minor updates to design assets for Combo Box (to include an icon button to 'clear' the input field)
+* Finishing design assets for Date Picker, Date Range Picker, File Upload, and Tooltip in parallel w/ dev
 
 ### We need...
 * 
