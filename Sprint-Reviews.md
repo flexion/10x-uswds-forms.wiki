@@ -1,7 +1,8 @@
 ## 2020-06-04 Sprint Review
 
 ### We successfully completed:
-* 
+* Date Range Picker Updates
+* Combo Box Updates
 
 ### Next sprint we plan on tackling:
 * Establishing standards/baseline approach for use of icons in form components (color, size, icon family, etc.)
