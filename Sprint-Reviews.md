@@ -5,7 +5,7 @@
 * Combo Box Updates
 
 ### Next sprint we plan on tackling:
-* Establishing standards/baseline approach for use of icons in form components (color, size, icon family, etc.)
+* Guidelines for icons in form components (color, size, positioning, sourcing/family, implementation, etc.)
 * Minor updates to design assets for Combo Box
 * Finishing design assets for Date Picker, Date Range Picker, File Upload, and Tooltip
 
