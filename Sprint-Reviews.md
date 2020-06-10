@@ -6,7 +6,7 @@
 ### Also doing/done
 * 
 
-> XX% of Budget Used
+> 47% of Budget Used
 
 
 ## 2020-06-04 Sprint Review
