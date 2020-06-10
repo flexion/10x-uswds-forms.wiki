@@ -4,7 +4,7 @@
 * 
 
 ### Also doing/done
-* 
+* Documented [icon guidelines for advanced form controls](https://docs.google.com/document/d/1DlVxLksHDnBQg8VbeiHTVeB5VdI7S6Zuh6UPK2xjEQQ/edit#heading=h.4dvzt6kfc6i1)
 
 > 47% of Budget Used
 
