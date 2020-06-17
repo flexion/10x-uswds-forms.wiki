@@ -1,3 +1,15 @@
+## 2020-06-17 Sprint Review
+
+### We successfully completed:
+* Usability testing for file upload and date range picker
+
+### Next sprint we plan on tackling:
+* 
+
+### We need...
+* Thoughts on what's next: do we pick up new components or wrap the 10x project after this batch is done?
+
+
 ## 2020-06-11 10x Check-in
 
 ### Next batch of WIP
