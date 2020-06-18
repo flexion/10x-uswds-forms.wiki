@@ -2,13 +2,15 @@
 
 ### We successfully completed:
 * Usability testing for file upload and date range picker ([raw notes](https://docs.google.com/spreadsheets/d/1DIDyRYou2vai22c-RUyk2GQkwN4kXz27bb-vKNC0nIA/edit?usp=sharing) from 12 participants)
+* Deployed updates for the combo-box component
 
 ### Next sprint we plan on tackling:
 * Summarizing key takeaways from usability testing for file upload and date range picker
+* Preparing Date Picker / Date Range Picker for an upcoming release
 
 ### We need...
-* Thoughts on what's next: do we pick up new components or wrap the 10x project after this batch is done?
-
+* Accessibility testing of components in JAWS, etc..
+* Thoughts on what's next: do we pick up new components or wrap the 10x project after this batch?
 
 ## 2020-06-11 10x Check-in
 
