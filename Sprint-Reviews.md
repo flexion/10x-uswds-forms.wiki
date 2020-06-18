@@ -1,10 +1,10 @@
 ## 2020-06-18 Sprint Review
 
 ### We successfully completed:
-* Usability testing for file upload and date range picker
+* Usability testing for file upload and date range picker ([raw notes](https://docs.google.com/spreadsheets/d/1DIDyRYou2vai22c-RUyk2GQkwN4kXz27bb-vKNC0nIA/edit?usp=sharing) from 12 participants)
 
 ### Next sprint we plan on tackling:
-* 
+* Summarizing key takeaways from usability testing for file upload and date range picker
 
 ### We need...
 * Thoughts on what's next: do we pick up new components or wrap the 10x project after this batch is done?
