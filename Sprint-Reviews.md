@@ -4,7 +4,7 @@
 * 
 
 ### Also doing/done
-* Submitted pull request with update design assets for Combo box and new design assets for Date Picker, Date Range Picker, File Upload, and Tooltip. Awaiting review by Dan.
+* Submitted pull request with updated design assets for Combo box and new design assets for Date Picker, Date Range Picker, File Upload, and Tooltip. Awaiting review by Dan.
 
 > 56% of Budget Used
 
