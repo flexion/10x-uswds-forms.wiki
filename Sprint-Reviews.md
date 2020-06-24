@@ -1,3 +1,15 @@
+## 2020-06-24 10x Check-in
+
+### Next batch of WIP
+* 
+
+### Also doing/done
+* 
+
+> 56% of Budget Used
+
+
+
 ## 2020-06-18 Sprint Review
 
 ### We successfully completed:
