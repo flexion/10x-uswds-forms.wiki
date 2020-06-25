@@ -1,7 +1,7 @@
 ## 2020-06-24 10x Check-in
 
 ### Next batch of WIP
-* 
+* Begin design work on next components in the [backlog](https://github.com/orgs/uswds/projects/3)
 
 ### Also doing/done
 * Summarized [key takeaways from usability testing](https://docs.google.com/spreadsheets/d/1DIDyRYou2vai22c-RUyk2GQkwN4kXz27bb-vKNC0nIA/edit#gid=508586574) for file upload and date range picker
