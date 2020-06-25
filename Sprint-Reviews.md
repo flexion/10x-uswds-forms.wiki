@@ -4,7 +4,8 @@
 * 
 
 ### Also doing/done
-* Submitted pull request with updated design assets for Combo box and new design assets for Date Picker, Date Range Picker, File Upload, and Tooltip. Awaiting review by Dan.
+* Summarized [key takeaways from usability testing](https://docs.google.com/spreadsheets/d/1DIDyRYou2vai22c-RUyk2GQkwN4kXz27bb-vKNC0nIA/edit#gid=508586574) for file upload and date range picker
+* Submitted [pull request](https://github.com/uswds/uswds-for-designers/pull/76) with updated design assets for Combo box and new design assets for Date Picker, Date Range Picker, File Upload, and Tooltip. Awaiting review by Dan.
 
 > 56% of Budget Used
 
