@@ -1,3 +1,16 @@
+## 2020-07-01 Sprint Review
+
+### We successfully completed:
+* 
+
+### Next sprint we plan on tackling:
+* Design for Time picker and Word count
+
+### We need...
+* Review and approval of [pull request](https://github.com/uswds/uswds-for-designers/pull/76) for design assets (Combo box updates plus new design assets for Date Picker, Date Range Picker, File Upload, and Tooltip.)
+
+
+
 ## 2020-06-24 10x Check-in
 
 ### Next batch of WIP
