@@ -1,7 +1,7 @@
 ## 2020-07-01 Sprint Review
 
 ### We successfully completed:
-* 
+* [Pull request](https://github.com/uswds/uswds-for-designers/pull/76) for design assets
 
 ### Next sprint we plan on tackling:
 * Design for Time picker and Word count
