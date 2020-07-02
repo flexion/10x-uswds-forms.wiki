@@ -2,12 +2,18 @@
 
 ### We successfully completed:
 * [Pull request](https://github.com/uswds/uswds-for-designers/pull/76) for design assets
+* Pull request for [Tooltip component](https://github.com/uswds/uswds/pull/3485). Strengthened calculations for positioning. The guidance pull request was in the last sprint
+* Pull request for [File Input](https://github.com/uswds/uswds/pull/3523)
+* Pull request for [File Input Guidance](https://github.com/uswds/uswds-site/pull/987)
 
 ### Next sprint we plan on tackling:
 * Design for Time picker and Word count
 
 ### We need...
 * Review and approval of [pull request](https://github.com/uswds/uswds-for-designers/pull/76) for design assets (Combo box updates plus new design assets for Date Picker, Date Range Picker, File Upload, and Tooltip.)
+* Review updated positioning calculations on [Tooltip](https://github.com/uswds/uswds/pull/3485)
+* Response to questions on [File Input](https://github.com/uswds/uswds/pull/3523)
+* Review and response on [File Input Guidance](https://github.com/uswds/uswds-site/pull/987)
 
 
 
