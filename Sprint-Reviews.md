@@ -5,6 +5,8 @@
 * Pull request for [Tooltip component](https://github.com/uswds/uswds/pull/3485). Strengthened calculations for positioning. The guidance pull request was in the last sprint
 * Pull request for [File Input](https://github.com/uswds/uswds/pull/3523)
 * Pull request for [File Input Guidance](https://github.com/uswds/uswds-site/pull/987)
+* Pull request for [Date Picker / Date Range Picker](https://github.com/uswds/uswds/pull/3457)
+* Pull request for [Date Picker Guidance / Date Range Picker Guidance](https://github.com/uswds/uswds-site/pull/939)
 
 ### Next sprint we plan on tackling:
 * Design for Time picker and Word count
@@ -14,6 +16,8 @@
 * Review updated positioning calculations on [Tooltip](https://github.com/uswds/uswds/pull/3485)
 * Response to questions on [File Input](https://github.com/uswds/uswds/pull/3523)
 * Review and response on [File Input Guidance](https://github.com/uswds/uswds-site/pull/987)
+* Review for [Date Picker / Date Range Picker](https://github.com/uswds/uswds/pull/3457) pull request
+* Review for [Date Picker Guidance / Date Range Picker Guidance](https://github.com/uswds/uswds-site/pull/939) pull request
 
 
 
