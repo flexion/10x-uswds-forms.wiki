@@ -1,4 +1,4 @@
-## 2020-07-01 Sprint Review
+## 2020-07-02 Sprint Review
 
 ### We successfully completed:
 * [Pull request](https://github.com/uswds/uswds-for-designers/pull/76) for design assets
