@@ -1,3 +1,16 @@
+## 2020-07-16 Sprint Review
+
+### We successfully completed:
+* Demoed at USWDS monthly call: code, guidance, and design assets for File input, Date picker, Date range picker, and Tooltip
+* Began collecting community feedback on Time picker and Word count
+
+### Next sprint we plan on tackling:
+* Code, guidance, and design assets for Time picker and Word count
+
+### We need...
+* nothing
+
+
 ## 2020-07-02 Sprint Review
 
 ### We successfully completed:
