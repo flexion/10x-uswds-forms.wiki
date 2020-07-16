@@ -6,8 +6,7 @@
 * Began collecting community feedback on Progress indicator and writing code
 
 ### Next sprint we plan on tackling:
-* Code, guidance, and design assets for Time picker and Word count
-* Code, guidance, and design for progress indicator.
+* Code, guidance, and design assets for Time picker and Progress indicator
 
 ### We need...
 * nothing
