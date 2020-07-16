@@ -2,9 +2,8 @@
 
 ### We successfully completed:
 * Demoed at USWDS monthly call: code, guidance, and design assets for File input, Date picker, Date range picker, and Tooltip
-* Began collecting community feedback on Time picker and Word count
-* Started collecting community feed on progress indicator and writing code
-* Initial implementation of the time picker
+* Began collecting community feedback on Time picker and writing code
+* Began collecting community feedback on Progress indicator and writing code
 
 ### Next sprint we plan on tackling:
 * Code, guidance, and design assets for Time picker and Word count
