@@ -1,6 +1,21 @@
 ## 2020-07-16 Sprint Review
 
 ### We successfully completed:
+* Submitted PR for Time picker
+* Submitted PR for ~~Progress~~ Step indicator
+
+### Next sprint we plan on tackling:
+* Finalize design assets for Time picker and Step indicator
+
+### We need...
+* to party!
+
+
+
+
+## 2020-07-16 Sprint Review
+
+### We successfully completed:
 * Demoed at USWDS monthly call: code, guidance, and design assets for File input, Date picker, Date range picker, and Tooltip
 * Began collecting community feedback on Time picker and writing code
 * Began collecting community feedback on Progress indicator and writing code
