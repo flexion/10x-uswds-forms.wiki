@@ -4,6 +4,8 @@
 * Submitted PR for Time picker
 * Submitted PR for ~~Progress~~ Step indicator
 * Submitted PR for Step indicator guidance
+* Added disabled styling to File Input
+* Fixed positioning bug on Tooltip
 
 ### Next sprint we plan on tackling:
 * Finalize design assets for Time picker and Step indicator
