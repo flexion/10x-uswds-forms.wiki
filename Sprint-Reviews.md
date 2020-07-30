@@ -3,6 +3,7 @@
 ### We successfully completed:
 * Submitted PR for Time picker
 * Submitted PR for ~~Progress~~ Step indicator
+* Submitted PR for Step indicator guidance
 
 ### Next sprint we plan on tackling:
 * Finalize design assets for Time picker and Step indicator
